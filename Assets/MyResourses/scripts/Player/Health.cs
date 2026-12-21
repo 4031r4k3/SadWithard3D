@@ -1,0 +1,17 @@
+using UnityEngine;
+
+public class Health : MonoBehaviour
+{
+    [SerializeField] private int _maxHealth = 100;
+    [SerializeField] private int _minHealth = 0;
+    private int _health;
+    private void Awake()
+    {
+        _health = _maxHealth;
+    }
+    private void TakeDamage(int _damage)
+    {
+        int _afterHealth = _health - _damage;
+        _health = Mathf.Max(_minHealth, _afterHealth);
+    }
+}
