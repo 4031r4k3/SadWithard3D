@@ -9,9 +9,10 @@ public class Health : MonoBehaviour
     {
         _health = _maxHealth;
     }
-    private void TakeDamage(int _damage)
+    public void TakeDamage(int _damage)
     {
         int _afterHealth = _health - _damage;
         _health = Mathf.Max(_minHealth, _afterHealth);
+        Debug.Log("Урон нанесён" + _health);
     }
 }
