@@ -29,5 +29,6 @@ public class Weapon : MonoBehaviour
         {
             health.TakeDamage(_damage);
         }
+
     }
 }
