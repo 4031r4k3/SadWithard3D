@@ -26,8 +26,10 @@ public class DungeonGenerator : MonoBehaviour
         {
             for (int j = 00; j < size.y; j++)
             {
-               var newRoom = Instantiate(room, new Vector3(i * offset.x, 0, j * offset.y), Quaternion.identity, transform).GetComponent<RoomBehavior>();
+               var newRoom = Instantiate(room, new Vector3(i * offset.x, 0, -j * offset.y), Quaternion.identity, transform).GetComponent<RoomBehavior>();
                 newRoom.UpdateRoom(board[Mathf.FloorToInt(i+j*size.x)].status);
+
+                newRoom.name += " " + i + "-" + j;
             }
         }
     }
