@@ -236,12 +236,12 @@ GameObject:
   - component: {fileID: 407177711}
   - component: {fileID: 407177715}
   m_Layer: 0
-  m_Name: W
+  m_Name: chest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!65 &407177711
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -740,12 +740,12 @@ GameObject:
   - component: {fileID: 1716707869}
   - component: {fileID: 1716707868}
   m_Layer: 0
-  m_Name: Cylinder
+  m_Name: medkit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!136 &1716707868
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -854,12 +854,12 @@ GameObject:
   - component: {fileID: 1945709003}
   - component: {fileID: 1945709002}
   m_Layer: 0
-  m_Name: Cylinder (1)
+  m_Name: nothing
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!136 &1945709002
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -967,6 +967,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 4231334880641703075, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
+      propertyPath: _attackSpeed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4231334880641703075, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
+      propertyPath: _shootEffect
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 5825556377767618244, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.5718
@@ -1007,6 +1015,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9218849615819206251, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.92959654
+      objectReference: {fileID: 0}
+    - target: {fileID: 9218849615819206251, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.1271574
+      objectReference: {fileID: 0}
+    - target: {fileID: 9218849615819206251, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.3845
+      objectReference: {fileID: 0}
+    - target: {fileID: 9218849615819206251, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.2326
+      objectReference: {fileID: 0}
+    - target: {fileID: 9218849615819206251, guid: a7fa3ecd5f6aac943baba86052a03f67, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0537
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1017,11 +1045,11 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 410087041}
+  - {fileID: 507103137}
   - {fileID: 658836136}
   - {fileID: 247322678}
   - {fileID: 832575519}
   - {fileID: 4812154324907124240}
-  - {fileID: 507103137}
   - {fileID: 407177714}
   - {fileID: 1716707871}
   - {fileID: 1945709005}

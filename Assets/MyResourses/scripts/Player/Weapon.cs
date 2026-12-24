@@ -8,13 +8,16 @@ public class Weapon : MonoBehaviour
     [SerializeField] private Camera _camera;
     [SerializeField] private float _maxDistance = 100f;
     [SerializeField] private LayerMask _hitMask;
+    float _nextAttackTime = 0f;
 
     private void Update()
     {
-        if (Mouse.current.leftButton.wasPressedThisFrame)
+        if (Mouse.current.leftButton.wasPressedThisFrame && Time.time >= _nextAttackTime)
         {
+            _nextAttackTime = Time.time + _attackSpeed;
             Shoot();
         }
+
     }
 
     private void Shoot()
@@ -29,6 +32,5 @@ public class Weapon : MonoBehaviour
         {
             health.TakeDamage(_damage);
         }
-
     }
 }
